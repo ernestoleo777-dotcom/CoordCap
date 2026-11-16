@@ -6,7 +6,7 @@ license: Apache-2.0
 authors:
   - family-names: Li
     given-names: Hongchen
-abstract: "Rights-scoped public code projection for the accepted and frozen CoordCap paper."
+abstract: "Code for a budgeted study of multi-principal reasoning with deterministic constraint, regret and Pareto-efficiency evaluation."
 repository-code: "https://github.com/ernestoleo777-dotcom/CoordCap"
 url: "https://openreview.net/forum?id=xNdtZjgf7T"
 preferred-citation:

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-16 — Research overview and citation clarity
+
+- Reorganize both READMEs around the accepted Workshop paper, research question, code guide and offline quick start.
+- Add a ready-to-use BibTeX citation and a concise account of the budget ablation validity qualification.
+- Preserve protocol distinctions, reused-record counts and the limits of public experiment reproduction.
+- Refresh documentation hashes without changing scientific code, frozen protocols or paper results.
+
 ## 2026-11-02 — Offline usability upgrade
 
 - Add `python -m coordcap demo`, a newly authored educational task with bilingual output, optional JSON and explicit candidate inspection.
