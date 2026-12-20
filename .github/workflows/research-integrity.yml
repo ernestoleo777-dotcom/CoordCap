@@ -17,7 +17,7 @@ jobs:
       - id: audit
         name: Run mechanical repository audit
         # ResearchAuditKit v0.1.0-rc.3
-        uses: ernestoleo777-dotcom/ResearchAuditKit@72ee132038a36d8678da11e86d3b953726a5e9a7
+        uses: ernestoleo777-dotcom/RerunLint@72ee132038a36d8678da11e86d3b953726a5e9a7
         with:
           path: .
           policy: .rak/policy.yaml
